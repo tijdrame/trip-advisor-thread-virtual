@@ -1,4 +1,4 @@
-package com.emard.trip_advisor.dto;
+package com.emard.tripadvisor.dto;
 
 import lombok.Builder;
 

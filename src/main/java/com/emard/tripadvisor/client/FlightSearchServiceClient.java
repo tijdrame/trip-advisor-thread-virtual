@@ -1,6 +1,6 @@
-package com.emard.trip_advisor.client;
+package com.emard.tripadvisor.client;
 
-import com.emard.trip_advisor.dto.Flight;
+import com.emard.tripadvisor.dto.Flight;
 import lombok.RequiredArgsConstructor;
 import org.springframework.core.ParameterizedTypeReference;
 import org.springframework.web.client.RestClient;

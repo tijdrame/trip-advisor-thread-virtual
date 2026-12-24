@@ -1,13 +1,11 @@
-package com.emard.trip_advisor;
+package com.emard.tripadvisor;
 
-import com.emard.trip_advisor.dto.Accommodation;
-import com.emard.trip_advisor.dto.FlightReservationRequest;
-import com.emard.trip_advisor.dto.FlightReservationResponse;
-import com.emard.trip_advisor.dto.Weather;
+import com.emard.tripadvisor.dto.Accommodation;
+import com.emard.tripadvisor.dto.FlightReservationRequest;
+import com.emard.tripadvisor.dto.FlightReservationResponse;
+import com.emard.tripadvisor.dto.Weather;
 import lombok.extern.slf4j.Slf4j;
 import org.junit.jupiter.api.Test;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 import org.springframework.core.ParameterizedTypeReference;
 import org.springframework.web.client.RestClient;
 

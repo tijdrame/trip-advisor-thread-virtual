@@ -1,4 +1,4 @@
-package com.emard.trip_advisor;
+package com.emard.tripadvisor;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

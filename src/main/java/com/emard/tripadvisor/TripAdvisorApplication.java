@@ -1,4 +1,4 @@
-package com.emard.trip_advisor;
+package com.emard.tripadvisor;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

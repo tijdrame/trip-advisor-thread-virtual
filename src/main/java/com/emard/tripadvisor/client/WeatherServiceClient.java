@@ -1,17 +1,17 @@
-package com.emard.trip_advisor.client;
+package com.emard.tripadvisor.client;
 
-import com.emard.trip_advisor.dto.LocalRecommendations;
+import com.emard.tripadvisor.dto.Weather;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.client.RestClient;
 
 @RequiredArgsConstructor
-public class LocalRecommendationServiceClient {
+public class WeatherServiceClient {
     private final RestClient client;
 
-    public LocalRecommendations getRecommendations(String airportCode){
+    public Weather getWeather(String airportCode){
         return this.client.get()
                 .uri("{airportCode}", airportCode)
                 .retrieve()
-                .body(LocalRecommendations.class);
+                .body(Weather.class);
     }
 }

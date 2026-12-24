@@ -1,22 +1,21 @@
-package com.emard.trip_advisor.client;
+package com.emard.tripadvisor.client;
 
-import com.emard.trip_advisor.dto.Accommodation;
+import com.emard.tripadvisor.dto.Event;
 import lombok.RequiredArgsConstructor;
 import org.springframework.core.ParameterizedTypeReference;
 import org.springframework.web.client.RestClient;
 
 import java.util.List;
 
-//@Service
 @RequiredArgsConstructor
-public class AccommodationServiceClient {
+public class EventServiceClient {
     private final RestClient client;
 
-    public List<Accommodation> getAccommodations(String airportCode) {
+    public List<Event> getEvents(String airportCode) {
         return this.client.get()
                 .uri("{airportCode}", airportCode)
                 .retrieve()
-                .body(new ParameterizedTypeReference<List<Accommodation>>() {
+                .body(new ParameterizedTypeReference<List<Event>>() {
                 });
     }
 }

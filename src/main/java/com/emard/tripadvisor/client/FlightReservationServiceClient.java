@@ -1,7 +1,7 @@
-package com.emard.trip_advisor.client;
+package com.emard.tripadvisor.client;
 
-import com.emard.trip_advisor.dto.FlightReservationRequest;
-import com.emard.trip_advisor.dto.FlightReservationResponse;
+import com.emard.tripadvisor.dto.FlightReservationRequest;
+import com.emard.tripadvisor.dto.FlightReservationResponse;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.client.RestClient;
 
